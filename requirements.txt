@@ -1,0 +1,5 @@
+# Financial baseline on complete existing cleaned data
+numpy>=1.24,<3
+pandas>=2.0,<3
+scikit-learn>=1.3,<2
+pyarrow>=12

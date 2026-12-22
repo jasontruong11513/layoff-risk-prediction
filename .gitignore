@@ -1,0 +1,28 @@
+# Full original datasets must stay local (and may be held next to this repo)
+data_clean/
+Cleaned Datasets/
+data/
+*.parquet
+*.db
+*.sqlite
+*.sqlite3
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+results/
+checkpoints/
+*.zip
+*.7z
+*.001
+*.002
+# Python environments / secrets
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.env.*
+!*.example
+.DS_Store

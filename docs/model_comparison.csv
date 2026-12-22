@@ -1,0 +1,7 @@
+dataset,model,test_roc_auc,training_time_seconds,notes
+financial,Random Forest,0.791,26.1,Full financial test set
+financial,Feedforward neural network,0.765,153.9,Five seeds combined
+financial,LSTM,0.764,86.0,Five seeds combined
+text,Random Forest,0.720,5.5,Text TF-IDF and keyword features - 2884 test rows
+text,Bidirectional LSTM,0.730,882.7,Neural text - 2348 test rows
+text,CNN,0.695,281.5,Neural text - 2348 test rows

@@ -1,0 +1,16 @@
+# Illustrative dependencies to inspect/run original research notebooks.
+# Version parity with the original Colab environment is not guaranteed.
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+scipy
+requests
+pyarrow
+wordcloud
+xgboost
+torch
+nbformat
+beautifulsoup4
+markdownify
